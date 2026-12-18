@@ -71,7 +71,7 @@ Main Python packages:
 Clone the repository:
 
 ```bash
-git clone https://github.com/greguslab/KnobLooper.git
+git clone https://github.com/gregboutiere/KnobLooper.git
 cd KnobLooper
 ```
 
