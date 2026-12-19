@@ -176,4 +176,8 @@ Bug reports, tests, and workflow feedback are welcome.
 
 ## License
 
-This project is licensed under the MIT License. See the `LICENSE` file.
+**© 2026 Grégory Boutière.** KnobLooper is free for personal and professional use, including paid work. New original contributions are provided under the [KnobLooper free-use license](LICENSE), not under an open-source license. The license does not authorize redistribution, resale or reuse of newly licensed original code in other products without permission, subject to statutory rights, GitHub's terms and third-party licenses.
+
+**Previous MIT grants remain valid.** The code published through [commit `7cbc956`](https://github.com/gregboutiere/KnobLooper/tree/7cbc95652446743f1713410abb3f778924eef677) was released under the [MIT License](https://github.com/gregboutiere/KnobLooper/blob/7cbc95652446743f1713410abb3f778924eef677/LICENSE). Those permissions are not revoked, including for previously MIT-licensed portions still present in later versions.
+
+PySide6, mido, python-rtmidi and python-osc remain subject to their own licenses.
