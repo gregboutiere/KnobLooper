@@ -1,21 +1,35 @@
-MIT License
+# KnobLooper — Licence d’utilisation gratuite
 
-Copyright (c) 2026 Gregory Boutiere
+**© 2026 Grégory Boutière. Tous droits réservés sur le code original de KnobLooper, sous réserve des autorisations ci-dessous.**
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## 1. Ce que la licence autorise
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Grégory Boutière vous accorde gratuitement un droit non exclusif d’installer et d’utiliser les versions officielles de KnobLooper qu’il met à disposition sous cette licence, y compris en exécutant le code source officiel non modifié pour ces usages. Vous pouvez l’utiliser à titre personnel, associatif, éducatif ou professionnel, y compris pour des prestations rémunérées, des expositions payantes et des installations commerciales. Aucune redevance n’est due à Grégory Boutière pour ces usages.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Vous pouvez utiliser le logiciel sur les postes dont vous disposez légalement, y compris sur plusieurs postes au sein de votre organisation, et conserver les copies nécessaires à votre propre utilisation et à vos sauvegardes. Une organisation peut autoriser les personnes qui travaillent pour elle à utiliser le logiciel pour ses activités.
+
+## 2. Vos projets et vos créations
+
+Cette licence n’impose aucune redevance ni obligation de créditer KnobLooper sur vos projets et créations. Vous restez libre d’utiliser, de partager et de commercialiser vos propres presets, données d’automation et créations, sous réserve des droits de tiers. Grégory Boutière ne revendique aucun droit sur vos créations du seul fait qu’elles ont été produites avec le logiciel.
+
+## 3. Ce que Grégory Boutière conserve
+
+Cette licence ne transfère aucun droit de propriété sur le code original de KnobLooper. Elle n’autorise pas à redistribuer, revendre ou sous-licencier l’application, son code original ou une version modifiée, ni à intégrer tout ou partie du code original dans un autre produit. Pour recommander le logiciel, vous pouvez partager le lien vers son téléchargement officiel. Un autre usage du code original nécessite l’autorisation écrite de Grégory Boutière, sauf droit accordé par la loi ou par les conditions applicables de l’hébergeur.
+
+Ces limites ne s’appliquent pas aux fichiers que vous créez avec le logiciel, ni aux droits qui vous sont accordés sur les composants tiers par leurs propres licences, notamment les droits de modification et de remplacement des bibliothèques LGPL et de rétro-ingénierie pour déboguer ces modifications.
+
+## 4. Composants tiers
+
+KnobLooper utilise des composants tiers qui restent soumis à leurs propres licences. Les notices fournies avec chaque distribution précisent les composants embarqués, leurs licences et, lorsque ces licences l’exigent, la manière d’obtenir leurs sources correspondantes ou de remplacer les bibliothèques concernées.
+
+La présente licence ne réduit aucun droit accordé par une licence tierce. En cas de conflit, la licence tierce prévaut pour le composant ou le code qu’elle couvre.
+
+## 5. Assistance, garanties et droits impératifs
+
+Le logiciel est fourni sans engagement de maintenance, d’assistance ou de compatibilité avec un matériel particulier, sauf engagement distinct. Avant un usage en représentation, vérifiez le fonctionnement avec vos contrôleurs et destinations OSC.
+
+Rien dans ce texte ne limite les garanties, recours ou autres droits que la loi applicable ne permet pas d’exclure, notamment les droits impératifs liés à l’utilisation et à l’interopérabilité des logiciels.
+
+## 6. Versions antérieures sous licence MIT
+
+Le code de KnobLooper publié jusqu’au commit 7cbc95652446743f1713410abb3f778924eef677 inclus a été mis à disposition sous licence MIT (voir https://github.com/gregboutiere/KnobLooper/blob/7cbc95652446743f1713410abb3f778924eef677/LICENSE). Les droits accordés par cette licence restent acquis pour les copies et portions de code ainsi publiées, y compris lorsqu’elles sont encore présentes dans une version ultérieure. La présente licence s’applique aux nouvelles contributions originales et aux futures versions dans la mesure permise par ces droits antérieurs ; elle n’annule ni ne restreint rétroactivement les autorisations MIT déjà accordées.
